@@ -1,0 +1,705 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: projects.spec.ts >> verify project navigation
+- Location: e2e\projects.spec.ts:3:1
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: locator.click: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for locator('div.group').first().locator('a[href^="/projects/"]')
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f1e4]:
+  - banner [ref=f1e5]:
+    - navigation [ref=f1e6]:
+      - link "Sohail Ansari ." [ref=f1e7] [cursor=pointer]:
+        - /url: "#home"
+        - text: Sohail Ansari
+        - generic [ref=f1e8]: .
+      - generic [ref=f1e9]:
+        - link "Home" [ref=f1e10] [cursor=pointer]:
+          - /url: "#home"
+        - link "About" [ref=f1e11] [cursor=pointer]:
+          - /url: "#about"
+        - link "Skills" [ref=f1e12] [cursor=pointer]:
+          - /url: "#skills"
+        - link "Projects" [ref=f1e13] [cursor=pointer]:
+          - /url: "#projects"
+        - link "DevOps" [ref=f1e14] [cursor=pointer]:
+          - /url: "#devops"
+        - link "Experience" [ref=f1e15] [cursor=pointer]:
+          - /url: "#experience"
+        - link "Contact" [ref=f1e16] [cursor=pointer]:
+          - /url: "#contact"
+      - generic [ref=f1e17]:
+        - button "Toggle theme" [ref=f1e18] [cursor=pointer]
+        - link "Resume" [ref=f1e21] [cursor=pointer]:
+          - /url: /resume.pdf
+  - main [ref=f1e22]:
+    - generic [ref=f1e25]:
+      - generic [ref=f1e26]:
+        - generic [ref=f1e27]: Available for internships & entry-level roles
+        - heading "Full stack engineering, from first commit to production." [level=1] [ref=f1e29]
+        - paragraph [ref=f1e30]: Full Stack (MERN) & DevOps Engineer. I build and deploy web applications with React, Node.js, Express and MongoDB, with Docker, Git workflows and cloud deployment behind them.
+        - generic [ref=f1e31]:
+          - button "View Projects" [ref=f1e32] [cursor=pointer]
+          - link "Download Resume" [ref=f1e35] [cursor=pointer]:
+            - /url: /resume.pdf
+        - generic [ref=f1e36]:
+          - generic [ref=f1e37]:
+            - generic [ref=f1e38]: Location
+            - generic [ref=f1e39]: Punjab, India
+          - generic [ref=f1e40]:
+            - generic [ref=f1e41]: Education
+            - generic [ref=f1e42]: B.Tech CSE, Lovely Professional University
+          - generic [ref=f1e43]:
+            - generic [ref=f1e44]: DSA
+            - link "170+ LeetCode (DSA, opens in a new tab)" [ref=f1e45] [cursor=pointer]:
+              - /url: https://leetcode.com/u/SohailAnsari09/
+              - text: 170+ LeetCode
+        - generic [ref=f1e46]:
+          - link "GitHub profile (opens in a new tab)" [ref=f1e47] [cursor=pointer]:
+            - /url: https://github.com/sohailansari99
+            - text: GitHub
+          - link "LinkedIn profile (opens in a new tab)" [ref=f1e51] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/sohailansari0/
+            - text: LinkedIn
+          - link "LeetCode profile (opens in a new tab)" [ref=f1e56] [cursor=pointer]:
+            - /url: https://leetcode.com/u/SohailAnsari09/
+            - text: LeetCode
+          - link "HackerRank profile (opens in a new tab)" [ref=f1e59] [cursor=pointer]:
+            - /url: https://www.hackerrank.com/profile/sohailjustin40
+            - text: HackerRank
+          - link "Email me" [ref=f1e62] [cursor=pointer]:
+            - /url: mailto:sohailjustin40@gmail.com
+            - text: Email
+      - generic [ref=f1e66]: "[3D Container Stack / R3F]"
+    - generic [ref=f1e71]:
+      - generic: "01"
+      - generic [ref=f1e73]:
+        - generic [ref=f1e74]:
+          - generic [ref=f1e75]: 01 /
+          - heading "About Me" [level=2] [ref=f1e76]
+        - generic [ref=f1e77]:
+          - paragraph [ref=f1e79]: I am a Computer Science undergraduate at Lovely Professional University. I focus on building MERN applications with JWT authentication, Socket.io real-time features, and AI API integration. I care about how applications run in production and take an engineered approach to deployment. With a strong foundation in Data Structures and Algorithms, I aim to build reliable and scalable web solutions.
+          - generic [ref=f1e80]:
+            - generic [ref=f1e81]:
+              - generic [ref=f1e82]:
+                - generic [ref=f1e83]: 0+
+                - generic [ref=f1e85]: LeetCode Solved
+              - generic [ref=f1e86]:
+                - generic [ref=f1e87]: "0"
+                - generic [ref=f1e88]: Projects Deployed
+              - generic [ref=f1e89]:
+                - generic [ref=f1e90]: "0"
+                - generic [ref=f1e91]: Certifications
+              - generic [ref=f1e92]:
+                - generic [ref=f1e93]: "0"
+                - generic [ref=f1e94]: Current CGPA
+            - generic [ref=f1e95]:
+              - link "GitHub profile (opens in a new tab)" [ref=f1e96] [cursor=pointer]:
+                - /url: https://github.com/sohailansari99
+                - text: GitHub
+              - link "LinkedIn profile (opens in a new tab)" [ref=f1e100] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/sohailansari0/
+                - text: LinkedIn
+              - link "LeetCode profile (opens in a new tab)" [ref=f1e105] [cursor=pointer]:
+                - /url: https://leetcode.com/u/SohailAnsari09/
+                - text: LeetCode
+              - link "HackerRank profile (opens in a new tab)" [ref=f1e108] [cursor=pointer]:
+                - /url: https://www.hackerrank.com/profile/sohailjustin40
+                - text: HackerRank
+    - generic [ref=f1e111]:
+      - generic: "03"
+      - generic [ref=f1e113]:
+        - generic [ref=f1e114]:
+          - generic [ref=f1e115]: 03 /
+          - heading "Technical Skills" [level=2] [ref=f1e116]
+        - generic [ref=f1e117]:
+          - generic [ref=f1e118]:
+            - generic [ref=f1e119]: C
+            - generic [ref=f1e124]: C++
+            - generic [ref=f1e129]: Java
+            - generic [ref=f1e134]: JavaScript
+            - generic [ref=f1e139]: SQL
+            - generic [ref=f1e146]: React.js
+            - generic [ref=f1e151]: Next.js
+            - generic [ref=f1e156]: HTML5
+            - generic [ref=f1e161]: CSS3
+            - generic [ref=f1e166]: Tailwind CSS
+            - generic [ref=f1e171]: Node.js
+            - generic [ref=f1e176]: Express
+            - generic [ref=f1e181]: REST APIs
+            - generic [ref=f1e189]: JWT
+            - generic [ref=f1e194]: bcrypt
+            - generic [ref=f1e200]: Socket.io
+            - generic [ref=f1e205]: Nodemailer
+            - generic [ref=f1e211]: Cron Jobs
+            - generic [ref=f1e217]: C
+            - generic [ref=f1e222]: C++
+            - generic [ref=f1e227]: Java
+            - generic [ref=f1e232]: JavaScript
+            - generic [ref=f1e237]: SQL
+            - generic [ref=f1e244]: React.js
+            - generic [ref=f1e249]: Next.js
+            - generic [ref=f1e254]: HTML5
+            - generic [ref=f1e259]: CSS3
+            - generic [ref=f1e264]: Tailwind CSS
+            - generic [ref=f1e269]: Node.js
+            - generic [ref=f1e274]: Express
+            - generic [ref=f1e279]: REST APIs
+            - generic [ref=f1e287]: JWT
+            - generic [ref=f1e292]: bcrypt
+            - generic [ref=f1e298]: Socket.io
+            - generic [ref=f1e303]: Nodemailer
+            - generic [ref=f1e309]: Cron Jobs
+          - generic [ref=f1e315]:
+            - generic [ref=f1e316]: Cron Jobs
+            - generic [ref=f1e322]: Nodemailer
+            - generic [ref=f1e328]: Socket.io
+            - generic [ref=f1e333]: bcrypt
+            - generic [ref=f1e339]: JWT
+            - generic [ref=f1e344]: REST APIs
+            - generic [ref=f1e352]: Express
+            - generic [ref=f1e357]: Node.js
+            - generic [ref=f1e362]: Tailwind CSS
+            - generic [ref=f1e367]: CSS3
+            - generic [ref=f1e372]: HTML5
+            - generic [ref=f1e377]: Next.js
+            - generic [ref=f1e382]: React.js
+            - generic [ref=f1e387]: SQL
+            - generic [ref=f1e394]: JavaScript
+            - generic [ref=f1e399]: Java
+            - generic [ref=f1e404]: C++
+            - generic [ref=f1e409]: C
+            - generic [ref=f1e414]: Cron Jobs
+            - generic [ref=f1e420]: Nodemailer
+            - generic [ref=f1e426]: Socket.io
+            - generic [ref=f1e431]: bcrypt
+            - generic [ref=f1e437]: JWT
+            - generic [ref=f1e442]: REST APIs
+            - generic [ref=f1e450]: Express
+            - generic [ref=f1e455]: Node.js
+            - generic [ref=f1e460]: Tailwind CSS
+            - generic [ref=f1e465]: CSS3
+            - generic [ref=f1e470]: HTML5
+            - generic [ref=f1e475]: Next.js
+            - generic [ref=f1e480]: React.js
+            - generic [ref=f1e485]: SQL
+            - generic [ref=f1e492]: JavaScript
+            - generic [ref=f1e497]: Java
+            - generic [ref=f1e502]: C++
+            - generic [ref=f1e507]: C
+        - generic [ref=f1e512]:
+          - link "LeetCode profile (opens in a new tab)" [ref=f1e513] [cursor=pointer]:
+            - /url: https://leetcode.com/u/SohailAnsari09/
+            - generic [ref=f1e516]:
+              - generic [ref=f1e517]: 0+
+              - generic [ref=f1e519]: LeetCode Solved
+          - link "HackerRank profile (opens in a new tab)" [ref=f1e521] [cursor=pointer]:
+            - /url: https://www.hackerrank.com/profile/sohailjustin40
+            - generic [ref=f1e524]:
+              - generic [ref=f1e525]: 3-Star
+              - generic [ref=f1e526]: HackerRank
+          - generic [ref=f1e528]:
+            - generic [ref=f1e529]:
+              - generic [ref=f1e530]: ✓
+              - text: Problem Solving
+            - generic [ref=f1e531]:
+              - generic [ref=f1e532]: ✓
+              - text: C++
+            - generic [ref=f1e533]:
+              - generic [ref=f1e534]: ✓
+              - text: Java
+        - generic [ref=f1e535]:
+          - generic [ref=f1e536]:
+            - generic [ref=f1e537]: Categories
+            - listbox "Skill categories" [ref=f1e538]:
+              - option "All 33" [selected]:
+                - generic: All
+                - generic: "33"
+              - option "01 Languages 5":
+                - generic: "01"
+                - generic: Languages
+                - generic: "5"
+              - option "02 Frontend 5":
+                - generic: "02"
+                - generic: Frontend
+                - generic: "5"
+              - option "03 Backend 8":
+                - generic: "03"
+                - generic: Backend
+                - generic: "8"
+              - option "04 Databases 4":
+                - generic: "04"
+                - generic: Databases
+                - generic: "4"
+              - option "05 DevOps & Cloud 5":
+                - generic: "05"
+                - generic: DevOps & Cloud
+                - generic: "5"
+              - option "06 Tools 2":
+                - generic: "06"
+                - generic: Tools
+                - generic: "2"
+              - option "07 Core Concepts 4":
+                - generic: "07"
+                - generic: Core Concepts
+                - generic: "4"
+          - generic [ref=f1e541]:
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: C
+                  - paragraph: Coursework
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: C++
+                  - paragraph: LeetCode
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Java
+                  - paragraph: HackerRank
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: JavaScript
+                  - paragraph: E-commerce Platform
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: SQL
+                  - paragraph: Coursework
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: React.js
+                  - paragraph: E-commerce Platform
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Next.js
+                  - paragraph: Learning
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: HTML5
+                  - paragraph: Coursework
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: CSS3
+                  - paragraph: Coursework
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Tailwind CSS
+                  - paragraph: Both Projects
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Node.js
+                  - paragraph: E-commerce Platform
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Express
+                  - paragraph: E-commerce Platform
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: REST APIs
+                  - paragraph: E-commerce Platform
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: JWT
+                  - paragraph: E-commerce Platform
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: bcrypt
+                  - paragraph: E-commerce Platform
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Socket.io
+                  - paragraph: AI Productivity Platform
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Nodemailer
+                  - paragraph: AI Productivity Platform
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Cron Jobs
+                  - paragraph: AI Productivity Platform
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: MongoDB
+                  - paragraph: Both Projects
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Mongoose
+                  - paragraph: Both Projects
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: PostgreSQL
+                  - paragraph: Coursework
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: MySQL
+                  - paragraph: Coursework
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Docker
+                  - paragraph: LPU Bootcamp
+                - generic: Basic
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Git
+                  - paragraph: All Projects
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: GitHub
+                  - paragraph: All Projects
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Render
+                  - paragraph: Deployment
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: OCI
+                  - paragraph: Certified
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Postman
+                  - paragraph: API Testing
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: VS Code
+                  - paragraph: Daily Use
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: DSA
+                  - paragraph: LeetCode
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: OOP
+                  - paragraph: Coursework
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: CRUD
+                  - paragraph: Coursework
+            - generic:
+              - generic:
+                - generic:
+                  - paragraph: Full Stack
+                  - paragraph: Both Projects
+    - generic [ref=f1e542]:
+      - generic: "03"
+      - generic [ref=f1e544]:
+        - generic [ref=f1e545]:
+          - generic [ref=f1e546]: 03 /
+          - heading "Featured Projects" [level=2] [ref=f1e547]
+        - generic [ref=f1e548]:
+          - generic [ref=f1e549]:
+            - link "E-commerce Platform" [ref=f1e550] [cursor=pointer]:
+              - /url: /projects/ecommerce-platform
+            - generic [ref=f1e552]:
+              - generic [ref=f1e553]: "01"
+              - generic [ref=f1e554]:
+                - generic [ref=f1e555]: E-commerce Platform
+                - paragraph [ref=f1e559]: Full-stack stationery e-commerce app with category browsing and user reviews.
+              - generic [ref=f1e560]:
+                - generic [ref=f1e561]: Node.js
+                - generic [ref=f1e562]: Express.js
+                - generic [ref=f1e563]: MongoDB
+                - generic [ref=f1e564]: JWT
+                - generic [ref=f1e565]: REST APIs
+              - generic [ref=f1e566]:
+                - generic [ref=f1e567]: "2026"
+                - generic [ref=f1e568]:
+                  - link "GitHub Repository" [ref=f1e569] [cursor=pointer]:
+                    - /url: https://github.com/sohailansari99
+                  - link "Live Demo" [ref=f1e573] [cursor=pointer]:
+                    - /url: https://render.com
+          - generic [ref=f1e578]:
+            - link "AI Productivity Platform" [ref=f1e579] [cursor=pointer]:
+              - /url: /projects/ai-productivity-platform
+            - generic [ref=f1e581]:
+              - generic [ref=f1e582]: "02"
+              - generic [ref=f1e583]:
+                - generic [ref=f1e584]: AI Productivity Platform
+                - paragraph [ref=f1e588]: AI task manager with intelligent suggestions and real-time updates.
+              - generic [ref=f1e589]:
+                - generic [ref=f1e590]: Node.js
+                - generic [ref=f1e591]: Socket.io
+                - generic [ref=f1e592]: Nodemailer
+                - generic [ref=f1e593]: OpenRouter AI
+              - generic [ref=f1e594]:
+                - generic [ref=f1e595]: "2026"
+                - generic [ref=f1e596]:
+                  - link "GitHub Repository" [ref=f1e597] [cursor=pointer]:
+                    - /url: https://github.com/sohailansari99
+                  - link "Live Demo" [ref=f1e601] [cursor=pointer]:
+                    - /url: https://render.com
+    - generic [ref=f1e608]:
+      - generic [ref=f1e609]:
+        - generic [ref=f1e610]: 04 /
+        - heading "DevOps & Deployment" [level=2] [ref=f1e611]
+      - paragraph [ref=f1e612]: How I ship. An engineered approach to software delivery, from source code to live environments.
+      - generic [ref=f1e613]:
+        - generic [ref=f1e614]:
+          - generic [ref=f1e620]: Step 01
+          - heading "Code" [level=3] [ref=f1e621]
+          - generic [ref=f1e622]: Git, GitHub Workflow
+        - generic [ref=f1e624]:
+          - generic [ref=f1e629]: Step 02
+          - heading "Build" [level=3] [ref=f1e630]
+          - generic [ref=f1e631]: Docker Containers
+        - generic [ref=f1e633]:
+          - generic [ref=f1e637]: Step 03
+          - heading "Deploy" [level=3] [ref=f1e638]
+          - generic [ref=f1e639]: Render / OCI
+        - generic [ref=f1e641]:
+          - generic [ref=f1e646]: Step 04
+          - heading "Run" [level=3] [ref=f1e647]
+          - generic [ref=f1e648]: Env Config & Logs
+      - generic [ref=f1e649]:
+        - generic [ref=f1e650]:
+          - generic [ref=f1e651]: Version Control
+          - generic [ref=f1e652]: Git/GitHub workflow, structured branching, conventional commits
+        - generic [ref=f1e653]:
+          - generic [ref=f1e654]: Containers
+          - generic [ref=f1e655]: Docker fundamentals, containerizing MERN applications
+        - generic [ref=f1e656]:
+          - generic [ref=f1e657]: Deployment
+          - generic [ref=f1e658]: Production deployments hosted on Render with automated builds
+        - generic [ref=f1e659]:
+          - generic [ref=f1e660]: Cloud Infrastructure
+          - generic [ref=f1e661]: Oracle Cloud Infrastructure (OCI); Certified AI Foundations & Data Platform
+        - generic [ref=f1e662]:
+          - generic [ref=f1e663]: Specialized Training
+          - generic [ref=f1e664]: AI-Driven MERN Stack Bootcamp with DevOps at LPU
+      - paragraph [ref=f1e666]: "Note: This portfolio is containerized and deployed through a GitHub Actions CI/CD pipeline."
+    - generic [ref=f1e669]:
+      - generic [ref=f1e670]:
+        - generic [ref=f1e671]: 05 /
+        - heading "Experience & Training" [level=2] [ref=f1e672]
+      - generic [ref=f1e676]:
+        - generic [ref=f1e678]: Jun 2026 – Jul 2026
+        - heading "AI-Driven MERN Stack Bootcamp with DevOps" [level=3] [ref=f1e679]
+        - heading "Lovely Professional University" [level=4] [ref=f1e680]
+        - list [ref=f1e681]:
+          - listitem [ref=f1e682]:
+            - generic [ref=f1e683]: —
+            - generic [ref=f1e684]: Built full-stack applications with MongoDB, Express.js, React.js and Node.js
+          - listitem [ref=f1e685]:
+            - generic [ref=f1e686]: —
+            - generic [ref=f1e687]: Covered REST APIs, authentication, CRUD operations and database integration
+          - listitem [ref=f1e688]:
+            - generic [ref=f1e689]: —
+            - generic [ref=f1e690]: Used Git/GitHub for version control and built foundational DevOps skills in Docker
+    - generic [ref=f1e693]:
+      - generic [ref=f1e694]:
+        - button "Training" [ref=f1e695] [cursor=pointer]
+        - button "Education" [ref=f1e696] [cursor=pointer]
+      - generic [ref=f1e697]:
+        - generic [ref=f1e698]: 06 /
+        - heading "Academic Education" [level=2] [ref=f1e699]
+      - generic [ref=f1e700]:
+        - generic [ref=f1e701]:
+          - generic [ref=f1e702]:
+            - generic [ref=f1e703]: Aug 2024 – Present
+            - heading "B.Tech, Computer Science and Engineering" [level=3] [ref=f1e704]
+            - paragraph [ref=f1e705]: Lovely Professional University
+          - generic [ref=f1e706]:
+            - generic [ref=f1e707]: Grade / Score
+            - generic [ref=f1e708]: 7.73 CGPA
+        - generic [ref=f1e709]:
+          - generic [ref=f1e710]:
+            - generic [ref=f1e711]: 2021 – 2023
+            - heading "Intermediate (Class XII)" [level=3] [ref=f1e712]
+            - paragraph [ref=f1e713]: Hare Ram Cum Inter College
+          - generic [ref=f1e714]:
+            - generic [ref=f1e715]: Grade / Score
+            - generic [ref=f1e716]: 72%
+    - generic [ref=f1e719]:
+      - generic [ref=f1e720]:
+        - generic [ref=f1e721]: 07 /
+        - heading "Certifications & Achievements" [level=2] [ref=f1e722]
+      - generic [ref=f1e723]:
+        - generic [ref=f1e724]:
+          - heading "Certifications" [level=3] [ref=f1e725]
+          - generic [ref=f1e726]:
+            - generic [ref=f1e728]:
+              - generic [ref=f1e729]: Sep 2026
+              - heading "Oracle Data Platform Certified Foundations Associate" [level=4] [ref=f1e730]
+              - paragraph [ref=f1e731]: Oracle
+            - link "View credential →" [ref=f1e733] [cursor=pointer]:
+              - /url: https://www.credly.com/badges/xyz
+          - generic [ref=f1e734]:
+            - generic [ref=f1e736]:
+              - generic [ref=f1e737]: Sep 2026
+              - heading "Oracle Cloud Infrastructure Certified AI Foundations Associate" [level=4] [ref=f1e738]
+              - paragraph [ref=f1e739]: Oracle
+            - link "View credential →" [ref=f1e741] [cursor=pointer]:
+              - /url: https://www.credly.com/badges/abc
+          - generic [ref=f1e744]:
+            - generic [ref=f1e745]: Apr 2026
+            - heading "Database Management System" [level=4] [ref=f1e746]
+            - paragraph [ref=f1e747]: Infosys
+        - generic [ref=f1e748]:
+          - heading "Achievements" [level=3] [ref=f1e749]
+          - generic [ref=f1e750]:
+            - paragraph [ref=f1e753]: 170+ LeetCode problems solved with multiple badges
+            - link "170+ profile (opens in a new tab)" [ref=f1e754] [cursor=pointer]:
+              - /url: https://leetcode.com/u/SohailAnsari09/
+              - text: View LeetCode profile →
+          - generic [ref=f1e755]:
+            - paragraph [ref=f1e758]: HackerRank 3-star badges in Problem Solving, C++ and Java
+            - link "HackerRank profile (opens in a new tab)" [ref=f1e759] [cursor=pointer]:
+              - /url: https://www.hackerrank.com/profile/sohailjustin40
+              - text: View HackerRank profile →
+          - paragraph [ref=f1e763]: Qualified for round 2, Adobe University Level Hackathon
+    - generic [ref=f1e766]:
+      - generic [ref=f1e767]:
+        - generic [ref=f1e768]: 08 /
+        - heading "Contact" [level=2] [ref=f1e769]
+      - generic [ref=f1e770]:
+        - generic [ref=f1e771]:
+          - generic [ref=f1e772]:
+            - heading "Let's talk about your next build." [level=3] [ref=f1e773]
+            - paragraph [ref=f1e774]: I'm currently looking for full-stack, MERN, or DevOps roles and internships. Feel free to reach out via email or connect on LinkedIn.
+          - generic [ref=f1e775]:
+            - generic [ref=f1e781]:
+              - generic [ref=f1e782]: Email
+              - generic [ref=f1e783]:
+                - generic [ref=f1e784]: sohailjustin40@gmail.com
+                - button "Copy email" [ref=f1e785] [cursor=pointer]
+            - generic [ref=f1e789]:
+              - link "GitHub profile (opens in a new tab)" [ref=f1e790] [cursor=pointer]:
+                - /url: https://github.com/sohailansari99
+                - text: GitHub
+              - link "LinkedIn profile (opens in a new tab)" [ref=f1e794] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/sohailansari0/
+                - text: LinkedIn
+              - link "LeetCode profile (opens in a new tab)" [ref=f1e799] [cursor=pointer]:
+                - /url: https://leetcode.com/u/SohailAnsari09/
+                - text: LeetCode
+              - link "HackerRank profile (opens in a new tab)" [ref=f1e802] [cursor=pointer]:
+                - /url: https://www.hackerrank.com/profile/sohailjustin40
+                - text: HackerRank
+              - generic [ref=f1e805]: Punjab, India
+        - generic [ref=f1e810]:
+          - generic [ref=f1e811]:
+            - generic [ref=f1e812]: Your Name
+            - textbox "Sohail Ansari" [ref=f1e813]
+          - generic [ref=f1e814]:
+            - generic [ref=f1e815]: Your Email
+            - textbox "sohail@example.com" [ref=f1e816]
+          - generic [ref=f1e817]:
+            - generic [ref=f1e818]: Message
+            - textbox "Hello, I'd like to discuss an opportunity..." [ref=f1e819]
+          - button "Send Message" [ref=f1e820] [cursor=pointer]
+    - generic "Section navigation" [ref=f1e824]:
+      - button "Go to home section" [ref=f1e825] [cursor=pointer]
+      - button "Go to about section" [ref=f1e826] [cursor=pointer]
+      - button "Go to skills section" [ref=f1e827] [cursor=pointer]
+      - button "Go to projects section" [ref=f1e828] [cursor=pointer]
+      - button "Go to devops section" [ref=f1e829] [cursor=pointer]
+      - button "Go to experience section" [ref=f1e830] [cursor=pointer]
+      - button "Go to education section" [ref=f1e831] [cursor=pointer]
+      - button "Go to certifications section" [ref=f1e832] [cursor=pointer]
+      - button "Go to contact section" [ref=f1e833] [cursor=pointer]
+    - button "Go to next section" [ref=f1e834] [cursor=pointer]: →
+  - contentinfo [ref=f1e835]:
+    - generic [ref=f1e836]:
+      - generic [ref=f1e837]:
+        - generic [ref=f1e838]: Sohail Ansari
+        - generic [ref=f1e839]: © 2026 — Built with React & R3F
+      - generic [ref=f1e840]:
+        - link "GitHub profile (opens in a new tab)" [ref=f1e841] [cursor=pointer]:
+          - /url: https://github.com/sohailansari99
+          - text: GitHub
+        - link "LinkedIn profile (opens in a new tab)" [ref=f1e842] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/sohailansari0/
+          - text: LinkedIn
+        - link "LeetCode profile (opens in a new tab)" [ref=f1e843] [cursor=pointer]:
+          - /url: https://leetcode.com/u/SohailAnsari09/
+          - text: LeetCode
+        - link "HackerRank profile (opens in a new tab)" [ref=f1e846] [cursor=pointer]:
+          - /url: https://www.hackerrank.com/profile/sohailjustin40
+          - text: HackerRank
+        - button "Back to top" [ref=f1e849] [cursor=pointer]
+```
+
+# Test source
+
+```ts
+  1  | import { test, expect } from '@playwright/test';
+  2  | 
+  3  | test('verify project navigation', async ({ page }) => {
+  4  |   await page.goto('/');
+  5  |   // Wait for the app to hydrate
+  6  |   await page.waitForLoadState('networkidle');
+  7  | 
+  8  |   // Count project rows
+  9  |   const projectRows = page.locator('div.group');
+  10 |   const count = await projectRows.count();
+  11 | 
+  12 |   console.log(`Found ${count} projects`);
+  13 | 
+  14 |   for (let i = 0; i < count; i++) {
+  15 |     const row = projectRows.nth(i);
+  16 |     // Find the link inside the row
+  17 |     const link = row.locator('a[href^="/projects/"]');
+  18 | 
+  19 |     // Click the link
+> 20 |     await link.click();
+     |                ^ Error: locator.click: Test timeout of 30000ms exceeded.
+  21 | 
+  22 |     // Assert navigation
+  23 |     await expect(page).toHaveURL(/\/projects\/.+/);
+  24 | 
+  25 |     // Return to home
+  26 |     await page.goBack();
+  27 |     await page.waitForLoadState('domcontentloaded');
+  28 |   }
+  29 | });
+  30 | 
+```

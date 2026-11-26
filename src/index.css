@@ -1,0 +1,499 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #F7F6F2;
+  --bg-2: #EFEDE6;
+  --surface: #ECE8DD;
+  --surface-2: #E3DED1;
+  --ink: #1B1A17;
+  --muted: #68635A;
+  --line: #D6D0C2;
+  --accent: #B94A2A;
+  --project-hover: #B94A2A;
+  --project-hover-rgb: 185, 74, 42;
+  --support: #2E4638;
+
+  /* Glow tokens — soft, low-opacity in light mode (25–40%) */
+  --glow-a: #E8A88C;
+  --glow-b: #F0D9A8;
+  --glow-c: #BFD3C3;
+}
+
+.dark {
+  --bg: #131210;
+  --bg-2: #1A1814;
+  --surface: #1E1C17;
+  --surface-2: #27241E;
+  --ink: #EDE8DB;
+  --muted: #9A9486;
+  --line: #34312A;
+  --accent: #E0764A;
+  --project-hover: #E0764A;
+  --support: #6FA283;
+
+  /* Glow tokens — soft, low-opacity in dark mode (8–18%) */
+  --glow-a: #C2562F;
+  --glow-b: #D9A441;
+  --glow-c: #2E4638;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+/* Prevent navbar from covering section anchors */
+section[id], .scroll-mt-24 {
+  scroll-margin-top: 80px;
+}
+
+body {
+  @apply bg-bg text-ink font-sans antialiased;
+  overflow-x: hidden;
+  font-size: 17px;
+  line-height: 1.65;
+  letter-spacing: -0.005em;
+}
+
+h1, h2, h3, h4 {
+  @apply font-display tracking-tight;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.mono {
+  @apply font-mono uppercase tracking-[0.12em] text-[11px];
+}
+
+/* Fluid typography scale — matches reference specs */
+.display-hero {
+  font-family: var(--font-display, 'Bricolage Grotesque', system-ui, sans-serif);
+  letter-spacing: -0.045em;
+  font-size: clamp(2.6rem, min(8.2vw, 12.5vh), 7rem);
+  font-weight: 600;
+  line-height: 0.94;
+}
+
+.display-xl {
+  font-family: var(--font-display, 'Bricolage Grotesque', system-ui, sans-serif);
+  letter-spacing: -0.035em;
+  font-size: clamp(2.25rem, 6vw, 4.75rem);
+  font-weight: 600;
+  line-height: 0.98;
+}
+
+.display-lg {
+  font-family: var(--font-display, 'Bricolage Grotesque', system-ui, sans-serif);
+  letter-spacing: -0.03em;
+  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.06;
+}
+
+.display-md {
+  font-family: var(--font-display, 'Bricolage Grotesque', system-ui, sans-serif);
+  letter-spacing: -0.02em;
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  font-weight: 600;
+  line-height: 1.18;
+}
+
+/* Accent italic style using Instrument Serif */
+.accent-italic {
+  color: var(--accent);
+  font-style: italic;
+  font-family: 'Instrument Serif', Georgia, serif;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+}
+
+/* Paper grain overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background-image: url("https://www.transparenttextures.com/patterns/felt.png");
+  opacity: 0.035;
+  /* decorative — stays below navbar (z-50) */
+  z-index: 40;
+}
+
+.hairline {
+  @apply border-line;
+  border-width: 0.5px;
+}
+
+/* Lenis smooth scroll */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* Shimmer animation for accent words */
+@keyframes shimmer {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+/* Ghost number styling — outline-type from reference */
+.ghost-number {
+  font-size: clamp(8rem, 20vw, 20rem);
+  line-height: 1;
+  font-weight: 300;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--line);
+  opacity: 0.3;
+  position: absolute;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-reverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-reverse 45s linear infinite;
+}
+
+.animate-marquee-reverse:hover {
+  animation-play-state: paused;
+}
+
+/* Line draw animation */
+@keyframes line-draw {
+  from { stroke-dashoffset: 1000; }
+  to { stroke-dashoffset: 0; }
+}
+
+.animate-line-draw {
+  stroke-dasharray: 1000;
+  animation: line-draw 1.5s ease-out forwards;
+}
+
+/* Tooltip */
+.tooltip {
+  position: relative;
+}
+
+
+/* decorative layers must never catch clicks.
+   Selectors here match ONLY dedicated decorative-layer classes.
+   Never use broad wildcards like [class*="cursor"] / [class*="background"]
+   here — they match interactive Tailwind utilities (cursor-pointer, bg-*)
+   and silently kill pointer events on real UI. */
+[class*="grain"], [class*="noise"], [class*="vignette"],
+[class*="blob-drift"], .cursor-light, canvas {
+  pointer-events: none;
+}
+nav, header { position: relative; z-index: 9999; }
+
+.tooltip::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  font-size: 11px;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--muted);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.2s ease;
+  background: var(--surface);
+  padding: 4px 8px;
+  border-radius: 2px;
+  border: 1px solid var(--line);
+}
+
+.tooltip:hover::after {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Magnetic button effect */
+.magnetic-btn {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ─── Reveal animations (reference-style) ─── */
+.reveal,
+.reveal-left,
+.reveal-right {
+  opacity: 0;
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal {
+  transform: translateY(28px);
+}
+
+.reveal-left {
+  transform: translateX(-28px);
+}
+
+.reveal-right {
+  transform: translateX(28px);
+}
+
+.reveal.visible,
+.reveal-left.visible,
+.reveal-right.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Staggered delays */
+.reveal-d1 { transition-delay: 60ms; }
+.reveal-d2 { transition-delay: 120ms; }
+.reveal-d3 { transition-delay: 180ms; }
+.reveal-d4 { transition-delay: 240ms; }
+.reveal-d5 { transition-delay: 300ms; }
+.reveal-d6 { transition-delay: 360ms; }
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .animate-marquee,
+  .animate-marquee-reverse {
+    animation: none;
+  }
+
+  .reveal,
+  .reveal-left,
+  .reveal-right {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* ─── Reveal helper for JS observer ─── */
+.reveal { opacity: 0; transform: translateY(28px); }
+.reveal-left { opacity: 0; transform: translateX(-28px); }
+.reveal-right { opacity: 0; transform: translateX(28px); }
+
+@keyframes revealUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── Living Background Blobs ─── */
+.blob-drift-a {
+  animation: blobDriftA 42s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.blob-drift-b {
+  animation: blobDriftB 48s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.blob-drift-c {
+  animation: blobDriftC 50s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes blobDriftA {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(70px, 90px) scale(1.06); }
+  100% { transform: translate(-50px, 60px) scale(0.94); }
+}
+
+@keyframes blobDriftB {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(-80px, -70px) scale(1.09); }
+  100% { transform: translate(60px, -50px) scale(0.93); }
+}
+
+@keyframes blobDriftC {
+  0%   { transform: translate(0, 0) scale(1); }
+  50%  { transform: translate(60px, -80px) scale(1.07); }
+  100% { transform: translate(-70px, -60px) scale(1.08); }
+}
+
+/* ─── Section Depth Alternation ─── */
+.depth-even {
+  background-color: var(--bg);
+}
+
+.depth-odd {
+  background-color: var(--bg-2);
+}
+
+.section-alt {
+  position: relative;
+  border-top: 1px solid transparent;
+}
+
+/* Accent line draw on scroll entry */
+.section-accent-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    var(--accent) 20%,
+    var(--glow-b) 50%,
+    var(--accent) 80%,
+    transparent 100%
+  );
+  opacity: 0.25;
+}
+
+.inner-gradient-surface {
+  background: linear-gradient(
+    to bottom,
+    rgba(var(--surface-rgb), 0.3) 0%,
+    transparent 100%
+  );
+}
+
+/* Touch device optimizations */
+@media (pointer: coarse) {
+  .blob-drift-a,
+  .blob-drift-b,
+  .blob-drift-c {
+    animation: none;
+  }
+}
+
+/* Cursor light hidden on touch devices and reduced motion */
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .cursor-light {
+    display: none !important;
+  }
+}
+
+/* ─── Project rows: stretched-link pattern + hover choreography ───
+   .project-row-link is the row's single <Link>; it fills the row
+   (absolute inset-0, z-1 below content z-10 and action buttons z-20).
+   No nested <a> inside <a>. */
+.project-row {
+  cursor: pointer;
+}
+
+.project-row-link {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  text-decoration: none;
+}
+
+/* Live Demo / GitHub buttons sit above the row link */
+.row-action-link {
+  position: relative;
+  z-index: 2;
+}
+
+.row-action-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Title: underline draws in on hover/focus */
+.project-row-title {
+  position: relative;
+}
+
+.project-row-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 1.5px;
+  background: var(--project-hover);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Arrow: slides 6px in on hover/focus */
+.project-row-arrow {
+  opacity: 0;
+  transform: translate(-6px, -6px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* Hover state: title+arrow accent, underline draws in, arrow slides,
+   faint accent row tint — all duplicated for keyboard focus */
+.project-row:hover .project-row-title,
+.project-row:focus-within .project-row-title {
+  color: var(--project-hover);
+}
+
+.project-row:hover .project-row-title::after,
+.project-row:focus-within .project-row-title::after {
+  transform: scaleX(1);
+}
+
+.project-row:hover .project-row-arrow,
+.project-row:focus-within .project-row-arrow {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* Visible focus ring + tint on the whole row when any inner control is focused */
+.project-row:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: -4px;
+  background-color: rgba(var(--project-hover-rgb), 0.07);
+}
